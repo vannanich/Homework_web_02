@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework 02</title>
+    <!-- <link rel="stylesheet" href="asset/style.css"> -->
+
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .mainSec{
+            width: 100%;
+            height: 50px 0px;
+            /* background-color: rgb(126, 215, 138); */
+            padding: 50px;
+        }
+        .container {
+            width: 1400px;
+            /* margin: auto; */
+        }
+        .container .row .card{
+            width: 350px;
+            height: 230px;
+            border-radius: 10px;
+            padding: 20px;
+            /* background-color: black; */
+        }
+        .row{
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+
+        /* ============================hover==================== */
+        .mainSec .card{
+            overflow: hidden;
+
+        }
+        .mainSec .card .photo img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+            transform: scale(1);
+            transition: 0.5s;
+        }
+        .mainSec .card .photo img:hover{
+            transform: scale(1.1);
+            
+        }
+        /* .mainSec .card:hover{
+            box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+        } */
+
+
+        a{
+            text-decoration: none;
+        }
+        .gallery {
+            display: flex;
+            font-family:Arial, Helvetica, sans-serif;
+            margin-left: 20px;
+        }
+        .gallery :hover{
+            color: teal;
+        }
+        .gallery .button{
+           background-color: yellow;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            font-weight: bold;
+            margin-left: 15px;
+            transform: scale(1);
+            transition: 0.5s;
+        }
+
+        .gallery .button:hover{
+           background-color: red;
+           color: white;
+           transform: scale(1.1);
+           
+        }
+
+
+
+        /*  Middleeeeee */
+        .middleSec{
+                width: 100%;
+                height: 50px 0px;
+                /* background-color: rgb(199, 176, 108); */
+                padding: 50px;
+        }
+        .container-1{
+            width: 1400px;
+            /* margin: auto;    */
+        }
+        .container-1 .row-1 .card-1{
+            width: 466px;
+            /* height: 400px; */
+            /* height: 330px; */
+            /* background-color: rgb(211, 198, 192); */
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        
+        .row-1{
+            display: flex;
+            flex-wrap: wrap;
+        }
+        /* ============================hover==================== */
+        .middleSec  .card-1 .photo{
+             overflow: hidden;
+             border-radius: 20px;
+        }
+        .middleSec .container-1 .card-1 img{
+            width: 100%;
+            height: 270px;
+            object-fit: cover;
+            border-radius: 10px;
+            transform: scale(1);
+            transition: 0.5s;
+         
+        }
+        /* .middleSec .card-1:hover{
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+        } */
+        .middleSec .container-1 .card-1 img:hover{
+            transform: scale(1.1);
+         
+        }
+
+        
+        .card-1 .card-body button{
+            /* border-color: rgb(236, 39, 39); */
+            border-radius: 5px;
+            padding: 10px 20px;
+            margin-top: 20px;
+            color: red;
+            transform: scale(1);
+            transition: 0.5s;
+            border: hidden;
+        }
+
+         .card-1 .card-body button:hover{
+            background-color: yellow;
+            border: hidden;
+            color:black;
+            transform: scale(1.1);
+            font-family:Arial, Helvetica, sans-serif;
+            font: bold;
+        }
+
+        .card-1 .card-body .card-text{
+           color: gray;
+           margin-top:10px;
+           
+        }
+        .card-1 .card-body .card-title{
+            margin-top:10px;
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(29, 27, 27);
+            font-size: 20px;
+           
+        }
+        .card-1 .card-body .category{
+           color: gray;
+           font-family: Arial, Helvetica, sans-serif;
+           
+        }
+        .head h1{
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .head p{
+            text-align: center;
+            color: gray;
+        }
+
+        .faqSection {
+            margin-top: 20px;
+        }
+
+        .faqSection .faqSection-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+
+        .faqSection .faqSection-header h2 {
+            font-size: 28px;
+            color: #1d3557;
+        }
+
+        .faqSection .faqSection-header p {
+            font-size: 14px;
+            color: #6c757d;
+            line-height: 1.4;
+        }
+
+        .faqSection .faqSection-item {
+            border-top: 1px solid #ddd;
+        }
+
+        .faqSection .faqSection-item:last-child {
+            border-bottom: 1px solid #ddd;
+        }
+
+        .faqSection .faqSection-button {
+            background: #f9f9f9;
+            color: #1d3557;
+            padding: 18px;
+            width: 100%;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: default;
+        }
+
+        .faqSection .faqSection-item.expanded .faqSection-button {
+            background: #d4e3ff; /* active look */
+        }
+
+        .faqSection .faqSection-content {
+            padding: 18px;
+            background: #fff;
+            color: #333;
+            display: block; /* All content shown by default */
+        }
+
+        .faqSection {
+            margin-top: 20px;
+        }
+
+        .faqSection .faqSection-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .faqSection .faqSection-header h2 {
+            font-size: 28px;
+            color: #1d3557;
+        }
+
+        .faqSection .faqSection-header p {
+            font-size: 14px;
+            color: #6c757d;
+            line-height: 1.4;
+        }
+
+        .faqSection .faqSection-item {
+            border-top: 1px solid #ddd;
+        }
+
+        .faqSection .faqSection-item:last-child {
+            border-bottom: 1px solid #ddd;
+        }
+
+        .faqSection .faqSection-button {
+            background: #f9f9f9;
+            color: #1d3557;
+            padding: 18px;
+            width: 100%;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: default;
+        }
+
+        .faqSection .faqSection-item.expanded .faqSection-button {
+            background: #d4e3ff;
+        }
+
+        .faqSection .faqSection-content {
+            padding: 18px;
+            background: #fff;
+            color: #333;
+            display: block;
+        }
+
+    </style>
+</head>
+<body>
+    <section class="mainSec">
+        <div class="container">
+            <div class="gallery">
+                <a href="https://themes.getbootstrap.com/preview/?theme_id=92316"><h1>Gallery </h1></a>
+                 <a href="asset/img/antalya.jpg" download="">
+                    <button class="button">Download image</button>
+                </a>
+            </div>
+            <div class="row">
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/antalya.jpg" alt="">
+                        <!-- <div class="overlay">Hi</div> -->
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/air-bnb.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/house.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/antalya.jpg" alt="">
+
+                    </div>
+                </div>
+
+
+                <!-- second col -->
+
+                 <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/air-bnb.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/palm-house.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/tiny-house.jpg" alt="">
+
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="photo">
+                        <img src="asset/img/air-bnb.jpg" alt="">
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="middleSec">
+        <div class="container-1">
+            <div class="row-1">
+                <div class="card-1">
+                    <div class="photo">
+                            <img  src="asset/img/house.jpg" alt="" >
+                    </div>
+                    <div class="card-body">
+                        <span class="category">Entire Apartment <span>&#8226; 3 Guests &#8226; 2 Beds</span></span>
+                        <h1 class="card-title">Lovely And Cosy apartment</h1>
+                        <p class="card-text">Siri's latest trick is offering a hands-free TV viewing experince , that will allow consumers to turn on or off their television,chanage inputs,Fast forward.</p>
+                        <button>FROM / NIGHT</button>
+                    </div>
+                </div>
+                <div class="card-1">
+                    <div class="photo">
+                            <img  src="asset/img/pool.jpg" alt="" >
+                    </div>
+                    <div class="card-body">
+                        <span class="category">Private Room <span>&#8226; 1 Guests &#8226; Sofa</span></span>
+                        <h1 class="card-title">Lovely And Cosy apartment</h1>
+                        <p class="card-text">As Uber works through a huge amount of internal management turmoil , the company is also consolidation and rationalizing more of its international business.</p>
+                        <button>FROM / NIGHT</button>
+                    </div>
+                </div>
+                <div class="card-1">
+                    <div class="photo">
+                            <img  src="asset/img/antalya.jpg" alt="" >
+                    </div>
+                    <div class="card-body">
+                        <span class="category">Entire Apartment <span>&#8226; 4 Guests &#8226; 2 Beds  </span></span>
+                        <h1 class="card-title">Indepentdent House bedroom kitchen</h1>
+                        <p class="card-text">music is something that every person has his or her own specific opinion about . Different People have different taste , and varius types of music.</p>
+                        <button>FROM / NIGHT</button>
+                    </div>
+                </div>
+
+                
+                <!-- Second col -->
+
+
+                <div class="card-1">
+                    <div class="photo">
+                            <img  src="asset/img/antalya.jpg" alt="" >
+                    </div>
+                    <div class="card-body">
+                        <span class="category">Entire Apartment <span>&#8226; 2 Guest &#8226;  1 Bed</span></span>
+                        <h1 class="card-title">Zen Geteway with pool and garden</h1>
+                        <p class="card-text">Fast forward , rewind and more,without having to first invoke a specific skill , or even press a button on their remote.</p>
+                        <button>FROM / NIGHT</button>
+                    </div>
+                </div>
+                <div class="card-1">
+                    <div class="photo">
+                            <img  src="asset/img/air-bnb.jpg" alt="" >
+                    </div>
+                    <div class="card-body">
+                        <span class="category">Entire Flat <span>&#8226; 8 Guests &#8226;  3 Rooms</span></span>
+                        <h1 class="card-title">Cheapest hotels for a luxury vacation </h1>
+                        <p class="card-text">Today , the company announced it will be combining its rides-on-demand business and UberEATS.</p>
+                        <button>FROM / NIGHT</button>
+                    </div>
+                </div>
+                <div class="card-1">
+                    <div class="photo">
+                            <img  src="asset/img/palm-house.jpg" alt="" >
+                    </div>
+                    <div class="card-body">
+                        <span class="category">Entire Apartment <span>&#8226;  2 Guests &#8226;  1 Bed</span></span>
+                        <h1 class="card-title">Cozy Double Room Near Station</h1>
+                        <p class="card-text">Different People have different taste , and various types of music have many ways of leaving an impact on someone.  </p>
+                        <button>FROM / NIGHT</button>
+                    </div>
+                </div>
+        </div>
+    </section>
+    <section class="faqSection">
+        <div class="faqSection-container">
+            <div class="faqSection-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>
+                    A lot of people don't appreciate the moment until it's passed. I'm not trying my hardest,<br>
+                    and I'm not trying to do
+                </p>
+            </div>
+            <div class="faqSection-item expanded">
+                <div class="faqSection-button">How do I order?</div>
+                <div class="faqSection-content show">
+                    <p>
+                        We're not always in the position that we want to be at. We're constantly growing.
+                        We're constantly making mistakes. We're constantly trying to express ourselves
+                        and actualize our dreams. If you have the opportunity to play this game of life
+                        you need to appreciate every moment. A lot of people don't appreciate the moment
+                        until it's passed.
+                    </p>
+                </div>
+            </div>
+
+            <div class="faqSection-item">
+                <div class="faqSection-button">How can I make the payment?</div>
+            </div>
+
+            <div class="faqSection-item">
+                <div class="faqSection-button">How much time does it take to receive the order?</div>
+            </div>
+
+            <div class="faqSection-item">
+                <div class="faqSection-button">Can I resell the products?</div>
+            </div>
+
+            <div class="faqSection-item">
+                <div class="faqSection-button">Where do I find the shipping details?</div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
